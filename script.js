@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function() {
         "Deployment": [
             { name: "Vercel", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
             { name: "Render", icon: "https://cdn.simpleicons.org/render/46E3B7" },
-            { name: "GitHub Pages", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" } // Optional, since you use Git
+            { name: "GitHub Pages", icon: "https://upload.wikimedia.org/wikipedia/commons/2/24/Github_logo_svg.svg" } // Optional, since you use Git
         ],
         "Tools & Research": [
             { name: "TensorFlow", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', function() {
             { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
             { name: "Gemini", icon: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" },
             { name: "ChatGPT", icon: "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" },
-            { name: "GitHub Copilot", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
+            { name: "GitHub Copilot", icon: "https://uxwing.com/github-copilot-white-icon/?hl=en-US" }
         ]
     };
 
