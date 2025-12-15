@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', function() {
             { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
             { name: "Gemini", icon: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" },
             { name: "ChatGPT", icon: "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" },
-            { name: "GitHub Copilot", icon: "https://uxwing.com/github-copilot-white-icon/?hl=en-US" }
+            { name: "GitHub Copilot", icon: "https://registry.npmmirror.com/@lobehub/icons-static-png/1.75.0/files/dark/githubcopilot.png" }
         ]
     };
 
