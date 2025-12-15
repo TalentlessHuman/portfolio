@@ -58,19 +58,18 @@ document.addEventListener('DOMContentLoaded', function() {
     //     { title: "Personal Portfolio Website", description: "A responsive portfolio built with HTML, CSS, and vanilla JavaScript.", tags: ["HTML", "CSS", "JavaScript"], image: "https://placehold.co/600x400/2C3E50/FFFFFF?text=Portfolio", demo: "#", code: "#", status: "completed" },
     //     { title: "Cattlytix", description: "A dynamic form for research. Further details are confidential (For Now).", tags: ["HTML", "CSS", "JS", "Python", "Excel"], image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", demo: "#", code: "#", status: "completed" },
     //     { title: "OralAI", description: "An innovative oral cancer detection device. Further details are confidential (For Now).", tags: ["Python", "C", "C++", "Arduino", "TensorFlow"], image: "https://placehold.co/600x400/e74c3c/FFFFFF?text=OralAI", demo: "#", code: "#", status: "ongoing" },
-    //     { title: "Blockchain Based Tracibility System", description: "Developing a traceability system using blockchain technology to ensure transparency and security in supply chains. Further details are confidential (For Now).", tags: ["Blockchain", "Security", "Web3"], image: "https://placehold.co/600x400/3498db/FFFFFF?text=Blockchain", demo: "#", code: "#", status: "ongoing" },
+    //     { title: "Indian PorkValueChain", description: "Developing a pork value chain traceability system using blockchain technology to ensure transparency and security in supply chains. Further details are confidential (For Now).", tags: ["Blockchain", "Security", "Web3"], image: "https://placehold.co/600x400/3498db/FFFFFF?text=Blockchain", demo: "#", code: "#", status: "ongoing" },
     //     { title: "Bollworm Counter", description: "An agricultural tech project to automatically count bollworms, aiding in pest control and crop management.", tags: ["HTML", "JS", "CSS", "Firebase", "Arduino", "C++"], image: "https://placehold.co/600x400/9b59b6/FFFFFF?text=Bollworm Counter", demo: "#", code: "#", status: "ongoing" }
     // ];
     const projects = [
         { title: "Personal Portfolio Website", description: "A responsive portfolio built with HTML, CSS, and JavaScript.", tags: ["HTML", "CSS", "JavaScript"], image: "https://placehold.co/600x400/2C3E50/FFFFFF?text=Portfolio", status: "completed" },
-        { title: "Cattlytix", description: "A dynamic form for research. Further details are confidential (For Now).", tags: ["HTML", "CSS", "JS", "Python", "Excel"], image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", status: "completed" },
+        { title: "Cattlytix", description: "A dynamic form for research. Further details are confidential (For Now).", tags: ["HTML", "CSS", "JS", "Python", "Excel"], image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", status: "ongoing" },
         { title: "Gurukul Computer Academy", description: "I have developed a comprehensive website for Gurukul Computer Academy, a institution dedicated to providing quality computer education to students.", tags: ["HTML", "CSS", "JS"], image: "https://placehold.co/600x400/F1C40F/FFFFFF?text=GCA", status: "completed"},
         {title: "RFID-Portfolio-Gemini-Opener", description: "An Arduino and Python-based system that uses RFID authentication to automatically launch predefined applications or websites, such as a personal portfolio or Google Gemini.", tags: ["Arduino", "Python", "RFID", "Automation", "IoT"], image: "https://placehold.co/600x400/d60d5d/FFFFFF?text=RFID-P-G-O", status: "completed"},
         { title: "OralAI", description: "An innovative oral cancer detection device. Further details are confidential (For Now).", tags: ["Python", "C", "C++", "Arduino", "TensorFlow"], image: "https://placehold.co/600x400/e74c3c/FFFFFF?text=OralAI", status: "ongoing" },
-        { title: "Blockchain Based Tracibility System", description: "Developing a traceability system using blockchain technology to ensure transparency and security in supply chains. Further details are confidential (For Now).", tags: ["Blockchain", "Security", "Web3"], image: "https://placehold.co/600x400/3498db/FFFFFF?text=B-B-T-S", status: "ongoing" },
+        { title: "Indian PorkValueChain", description: "Developing a value chain traceability system using blockchain technology to ensure transparency and security in supply chains. Further details are confidential (For Now).", tags: ["Blockchain", "Security", "Web3"], image: "https://placehold.co/600x400/3498db/FFFFFF?text=Indian PorkValueChain", status: "ongoing" },
         { title: "Bollworm Counter", description: "An agricultural tech project to automatically count bollworms, aiding in pest control and crop management.", tags: ["HTML", "JS", "CSS", "Firebase", "Arduino", "C++"], image: "https://placehold.co/600x400/9b59b6/FFFFFF?text=Bollworm Counter", status: "ongoing" },
-        { title: "B Bank", description: "An Smart Expenses Management Application. [Version 1.4]", tags: ["React", "Node.js", "HTML", "CSS", "MongoDB"], image: "https://placehold.co/600x400/3177e8/FFFFFF?text=B Bank", status: "completed" },
-        { title: "B Bank", description: "An Smart Expenses Management Application. [Version 1.4]", tags: ["React", "Node.js", "HTML", "CSS", "MongoDB"], image: "https://placehold.co/600x400/3177e8/FFFFFF?text=B Bank", status: "ongoing" }
+        { title: "B Bank", description: "An Smart Expenses Management Application. [Version 1.4]", tags: ["React", "Node.js", "HTML", "CSS", "MongoDB"], image: "https://placehold.co/600x400/3177e8/FFFFFF?text=B Bank", status: "completed" }
     ];
 
     const completedGrid = document.getElementById('completed-projects-grid');
@@ -173,13 +172,13 @@ document.addEventListener('DOMContentLoaded', function() {
         "Backend": [
             { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
             { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
-            { name: "Express", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" }
+            { name: "Express.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" }
         ],
         "Database": [
+            { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"},
             { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
             { name: "SQLite", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" },
-            { name: "Excel", icon: "https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" },
-            { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg", note: "Less Proficient" }
+            { name: "Excel", icon: "https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" }
         ],
         "Tools & Research": [
             { name: "TensorFlow", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
