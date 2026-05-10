@@ -66,59 +66,17 @@ body.light-theme * {
 
     pointer-events: none;
 
-    z-index: -1;
+    z-index: 0;
 }
 
-.code-line {
-
-    color: rgba(0,255,255,0.28);
-
-    text-shadow:
-    0 0 6px rgba(0,255,255,0.14);
-
-    opacity: 0.75;
-
-}
-
-.code-line {
-
-    position: absolute;
-    letter-spacing: 1px;
-    mix-blend-mode: screen;
-    font-weight: 500;
-    font-family: 'Share Tech Mono', monospace;
-
-    /* color: rgba(0,255,255,0.08); */
-
-    font-size: 1rem;
-
-    white-space: nowrap;
-
-    text-shadow:
-    0 0 8px rgba(0,255,255,0.08);
-
-    animation:
-    floatCode linear infinite;
-}
-
-.code-line {
-
-    z-index: -1;
-}
-
+.content,
+.sidebar,
 .profile-section {
 
     position: relative;
-
-    z-index: 5;
+    z-index: 2;
 }
 
-.code-line {
-
-    opacity: 0.5;
-
-    filter: blur(0.4px);
-}
 
 
 .code-line:nth-child(even) {
@@ -130,7 +88,32 @@ body.light-theme * {
 
     padding-top: 80px;
 }
+.code-line {
 
+    position: absolute;
+
+    font-family: 'Share Tech Mono', monospace;
+
+    color: rgba(0,255,255,0.22);
+
+    font-size: 1rem;
+
+    white-space: nowrap;
+
+    letter-spacing: 1px;
+
+    font-weight: 500;
+
+    text-shadow:
+    0 0 6px rgba(0,255,255,0.14);
+
+    opacity: 0.75;
+
+    animation:
+    floatCode linear infinite;
+
+    mix-blend-mode: screen;
+}
 body.light-theme .code-line {
 
     color: rgba(0,110,255,0.18);
@@ -1443,7 +1426,12 @@ body.light-theme .sidebar i {
     .container {
         flex-direction: column;
     }
-
+    .code-line {
+    
+        font-size: 0.7rem;
+    
+        opacity: 0.35;
+    }
     .sidebar {
         width: 100%;
         height: 70px; 
@@ -1486,6 +1474,17 @@ body.light-theme .sidebar i {
         padding: 0.5rem;
         flex-direction: column; 
         height: 100%;
+    }
+    .profile-image::before {
+
+        width: 270px;
+        height: 270px;
+    }
+    
+    .profile-image::after {
+    
+        width: 320px;
+        height: 320px;
     }
 
     .sidebar i {
@@ -1542,13 +1541,47 @@ body.light-theme .sidebar i {
     }
     
     .profile-image img {
-        width: 200px;
-        height: 200px;
+
+        width: 180px;
+        height: 180px;
+    }
+    .profile-section {
+
+        gap: 1.5rem;
+    
+        padding-top: 3rem;
     }
 
+    .typing-text {
+    
+        font-size: 2rem;
+    
+        line-height: 1.2;
+    }
+    
+    .profile-info h2 {
+    
+        font-size: 1rem;
+    
+        line-height: 1.5;
+    }
     .projects-grid {
         grid-template-columns: 1fr; 
         gap: 2rem;
+    }
+
+    .contact-buttons {
+    
+        flex-wrap: wrap;
+    
+        justify-content: center;
+    
+        gap: 1rem;
+    }
+
+    .profile-info {
+    
+        width: 100%;
     }
 
     /* TIMELINE FIXES FOR MOBILE */
@@ -1702,31 +1735,33 @@ body.light-theme .sidebar i {
     }
 }
 
-
 @keyframes floatCode {
 
     0% {
+
         transform:
-        translateX(-10vw)
+        translateX(-20vw)
         translateY(0px);
 
         opacity: 0;
     }
 
-    10% {
-        opacity: 1;
+    15% {
+        opacity: 0.8;
     }
 
     50% {
+
         transform:
-        translateX(50vw)
-        translateY(-8px);
+        translateX(40vw)
+        translateY(-10px);
     }
 
     100% {
+
         transform:
         translateX(120vw)
-        translateY(8px);
+        translateY(10px);
 
         opacity: 0;
     }
