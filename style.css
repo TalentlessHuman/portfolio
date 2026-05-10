@@ -69,84 +69,103 @@ body.light-theme * {
     z-index: -1;
 }
 
-.cyber-background span {
+.code-line {
 
     position: absolute;
 
-    color: rgba(0,255,255,0.08);
-
     font-family: 'Courier New', monospace;
+
+    color: rgba(0,255,255,0.08);
 
     font-size: 1rem;
 
     white-space: nowrap;
 
     text-shadow:
-    0 0 8px rgba(0,255,255,0.12);
+    0 0 8px rgba(0,255,255,0.08);
 
     animation:
-    cyberFloat linear infinite;
+    floatCode linear infinite;
 }
 
-.cyber-background span:nth-child(1) {
+.code-line {
+
+    opacity: 0.5;
+
+    filter: blur(0.4px);
+}
+
+body.light-theme .code-line {
+
+    color: rgba(0,140,255,0.08);
+
+    text-shadow:
+    0 0 6px rgba(0,140,255,0.06);
+}
+
+.line1 {
     top: 10%;
     left: -20%;
     animation-duration: 18s;
 }
 
-.cyber-background span:nth-child(2) {
+.line2 {
     top: 20%;
     left: -30%;
-    animation-duration: 22s;
+    animation-duration: 24s;
 }
 
-.cyber-background span:nth-child(3) {
-    top: 35%;
+.line3 {
+    top: 32%;
     left: -15%;
-    animation-duration: 17s;
-}
-
-.cyber-background span:nth-child(4) {
-    top: 50%;
-    left: -25%;
-    animation-duration: 25s;
-}
-
-.cyber-background span:nth-child(5) {
-    top: 65%;
-    left: -35%;
     animation-duration: 20s;
 }
 
-.cyber-background span:nth-child(6) {
-    top: 75%;
-    left: -10%;
-    animation-duration: 19s;
-}
-
-.cyber-background span:nth-child(7) {
-    top: 85%;
-    left: -30%;
-    animation-duration: 23s;
-}
-
-.cyber-background span:nth-child(8) {
-    top: 42%;
-    left: -20%;
-    animation-duration: 21s;
-}
-
-.cyber-background span:nth-child(9) {
-    top: 58%;
-    left: -15%;
+.line4 {
+    top: 45%;
+    left: -25%;
     animation-duration: 26s;
 }
 
-.cyber-background span:nth-child(10) {
-    top: 30%;
-    left: -40%;
-    animation-duration: 24s;
+.line5 {
+    top: 58%;
+    left: -35%;
+    animation-duration: 22s;
 }
+
+.line6 {
+    top: 70%;
+    left: -20%;
+    animation-duration: 25s;
+}
+
+.line7 {
+    top: 82%;
+    left: -30%;
+    animation-duration: 19s;
+}
+
+.line8 {
+    top: 15%;
+    left: -40%;
+    animation-duration: 28s;
+}
+
+.line9 {
+    top: 50%;
+    left: -18%;
+    animation-duration: 23s;
+}
+
+.line10 {
+    top: 90%;
+    left: -25%;
+    animation-duration: 27s;
+}
+
+
+
+
 
 
 body.light-theme {
@@ -1624,6 +1643,28 @@ body.light-theme .sidebar i {
 
 
 @keyframes cyberFloat {
+
+    from {
+        transform: translateX(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(160vw);
+        opacity: 0;
+    }
+}
+
+
+@keyframes floatCode {
 
     from {
         transform: translateX(0);
