@@ -237,7 +237,31 @@ document.addEventListener('DOMContentLoaded', function() {
             date: "3rd July 2025",
             description: "This certificate is awarded to Bikram Soren, in recognition of successfully completing a research internship at the ImageIDGP Lab, showcasing dedication, expertise, and outstanding contributions to the field.",
             image: "assets/C_imageidgp.png",
-            link: "https://drive.google.com/file/d/1_cireUMoieAfn4P65pa9ipG3Xjcw_WoH/view?usp=sharing"
+            link: "https://drive.google.com/file/d/1_cireUMoieAfn4P65pa9ipG3Xjcw_WoH/view?usp=drive_link"
+        },
+        {
+            title: "PORKPATH – BLOCKCHAIN BASED TRACEABILITY SYSTEM (FORMERLY KNOWN AS PORKVALITY0",
+            issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
+            date: "December 2025",
+            description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PorkVality', a blockchain-based traceability system for the pork value chain. The project showcased expertise in blockchain architecture, backend development, QR-based product tracking, custom mining implementation, and secure immutable record management.",
+            image: "assets/C_PorkVality.jpeg",
+            link: "https://drive.google.com/file/d/17ynNBuj96l_oaUugqkzB50AccMIuxjUp/view?usp=sharing"
+        },
+        {
+            title: "CATTLYTIX – ADVANCED ANALYTICS FOR NON-PRODUCTIVE CATTLE MANAGEMENT",
+            issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
+            date: "January 2026",
+            description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Cattlytix', a specialized analytics platform for non-productive cattle management. The project demonstrated strong expertise in software architecture, backend development, offline-capable analytics systems, and livestock data management solutions.",
+            image: "assets/C_Cattlytix.jpeg",
+            link: "https://drive.google.com/file/d/1cxt5Wk9_IOepUM3KrQD0ibbKTY4Hc_x2/view?usp=drive_link"
+        },
+        {
+            title: "BOLLWORM COUNTER – IOT BASED SMART AGRICULTURAL PEST MANAGEMENT SYSTEM",
+            issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
+            date: "November 2025",
+            description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Bollworm Counter', an IoT-based agricultural pest monitoring system. The project highlighted expertise in embedded systems, ESP8266 programming, IR sensor integration, GSM communication, and real-time automated pest detection and alert systems.",
+            image: "assets/C_Bollworm_Counter.jpeg",
+            link: "https://drive.google.com/file/d/165Bq6JS5oWveR42F8d0cNh7yIQl3qIzT/view?usp=drive_link"
         }
     ];
 
