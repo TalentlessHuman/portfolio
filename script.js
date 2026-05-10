@@ -240,7 +240,7 @@ document.addEventListener('DOMContentLoaded', function() {
             link: "https://drive.google.com/file/d/1_cireUMoieAfn4P65pa9ipG3Xjcw_WoH/view?usp=drive_link"
         },
         {
-            title: "PORKPATH – BLOCKCHAIN BASED TRACEABILITY SYSTEM (FORMERLY KNOWN AS PORKVALITY0",
+            title: "PORKPATH – BLOCKCHAIN BASED TRACEABILITY SYSTEM (FORMERLY KNOWN AS PORKVALITY)",
             issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
             date: "December 2025",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PorkVality', a blockchain-based traceability system for the pork value chain. The project showcased expertise in blockchain architecture, backend development, QR-based product tracking, custom mining implementation, and secure immutable record management.",
