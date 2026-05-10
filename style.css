@@ -71,21 +71,22 @@ body.light-theme * {
 
 .code-line {
 
-    color: rgba(0,255,255,0.18);
+    color: rgba(0,255,255,0.28);
 
     text-shadow:
-    0 0 10px rgba(0,255,255,0.12);
+    0 0 6px rgba(0,255,255,0.14);
 
     opacity: 0.75;
 
-    filter: blur(0.2px);
 }
 
 .code-line {
 
     position: absolute;
-
-    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+    mix-blend-mode: screen;
+    font-weight: 500;
+    font-family: 'Share Tech Mono', monospace;
 
     /* color: rgba(0,255,255,0.08); */
 
@@ -98,6 +99,18 @@ body.light-theme * {
 
     animation:
     floatCode linear infinite;
+}
+
+.code-line {
+
+    z-index: -1;
+}
+
+.profile-section {
+
+    position: relative;
+
+    z-index: 5;
 }
 
 .code-line {
@@ -120,7 +133,7 @@ body.light-theme * {
 
 body.light-theme .code-line {
 
-    color: rgba(0,110,255,0.22);
+    color: rgba(0,110,255,0.18);
 
     text-shadow:
     0 0 8px rgba(0,140,255,0.08);
@@ -129,65 +142,66 @@ body.light-theme .code-line {
 }
 
 .line1 {
-    top: 10%;
-    left: -20%;
-    animation-duration: 18s;
+    top: 12%;
+    left: -25%;
 }
 
 .line2 {
-    top: 20%;
+    top: 22%;
     left: -30%;
-    animation-duration: 24s;
 }
 
 .line3 {
-    top: 32%;
-    left: -15%;
-    animation-duration: 20s;
+    top: 34%;
+    left: -18%;
 }
 
 .line4 {
-    top: 45%;
-    left: -25%;
-    animation-duration: 26s;
+    top: 48%;
+    left: -28%;
 }
 
 .line5 {
-    top: 58%;
+    top: 62%;
     left: -35%;
-    animation-duration: 22s;
 }
 
 .line6 {
-    top: 70%;
-    left: -20%;
-    animation-duration: 25s;
+    top: 76%;
+    left: -22%;
 }
 
 .line7 {
-    top: 82%;
-    left: -30%;
-    animation-duration: 19s;
+    top: 88%;
+    left: -32%;
 }
 
 .line8 {
-    top: 15%;
+    top: 18%;
     left: -40%;
-    animation-duration: 28s;
 }
 
 .line9 {
-    top: 50%;
-    left: -18%;
-    animation-duration: 23s;
+    top: 54%;
+    left: -20%;
 }
 
 .line10 {
-    top: 90%;
-    left: -25%;
-    animation-duration: 27s;
+    top: 94%;
+    left: -30%;
 }
 
+.code-line:nth-child(odd) {
+
+    font-size: 1rem;
+}
+
+.code-line:nth-child(even) {
+
+    font-size: 0.9rem;
+
+    opacity: 0.5;
+}
 
 
 
@@ -1691,8 +1705,11 @@ body.light-theme .sidebar i {
 
 @keyframes floatCode {
 
-    from {
-        transform: translateX(0);
+    0% {
+        transform:
+        translateX(-10vw)
+        translateY(0px);
+
         opacity: 0;
     }
 
@@ -1700,12 +1717,17 @@ body.light-theme .sidebar i {
         opacity: 1;
     }
 
-    90% {
-        opacity: 1;
+    50% {
+        transform:
+        translateX(50vw)
+        translateY(-8px);
     }
 
-    to {
-        transform: translateX(160vw);
+    100% {
+        transform:
+        translateX(120vw)
+        translateY(8px);
+
         opacity: 0;
     }
 }
