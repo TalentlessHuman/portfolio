@@ -71,11 +71,23 @@ body.light-theme * {
 
 .code-line {
 
+    color: rgba(0,255,255,0.18);
+
+    text-shadow:
+    0 0 10px rgba(0,255,255,0.12);
+
+    opacity: 0.75;
+
+    filter: blur(0.2px);
+}
+
+.code-line {
+
     position: absolute;
 
     font-family: 'Courier New', monospace;
 
-    color: rgba(0,255,255,0.08);
+    /* color: rgba(0,255,255,0.08); */
 
     font-size: 1rem;
 
@@ -95,12 +107,25 @@ body.light-theme * {
     filter: blur(0.4px);
 }
 
+
+.code-line:nth-child(even) {
+
+    color: rgba(0,255,170,0.16);
+}
+
+.cyber-background {
+
+    padding-top: 80px;
+}
+
 body.light-theme .code-line {
 
-    color: rgba(0,140,255,0.08);
+    color: rgba(0,110,255,0.22);
 
     text-shadow:
-    0 0 6px rgba(0,140,255,0.06);
+    0 0 8px rgba(0,140,255,0.08);
+
+    opacity: 0.7;
 }
 
 .line1 {
