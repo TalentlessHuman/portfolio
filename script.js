@@ -220,7 +220,7 @@ document.addEventListener('DOMContentLoaded', function() {
             issuer: "GeeksforGeeks",
             date: "June 2024 - Dec 2024",
             description: "Successfully completed a 22-week course on GfG 160 - 160 Days of Problem Solving (With Summer Workshops).",
-            image: "assets/160gfg.png",
+            image: "assets/C_160gfg.png",
             link: "https://media.geeksforgeeks.org/courses/certificates/8b2c25bab599842a7046fcad61c5d4e9.pdf" // TODO: Add the actual verification link
         },
         {
@@ -228,7 +228,7 @@ document.addEventListener('DOMContentLoaded', function() {
             issuer: "World Wide Book of Records",
             date: "July 2022",
             description: "THE WORLD RECORD OF FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IS ACHIEVED BY BIKRAM SOREN ON 27 JULY 2022 IN UTTAR LATABARI, WEST BENGAL ,INDIA. HE (Born 10 March, 2005) SOLVED MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IN 4 MINUTES 56.70 SECONDS AND HAS SET A RECORD FOR THE WORLDWIDE BOOK OF RECORDS.",
-            image: "assets/wwbor.png",
+            image: "assets/A_wwbor.png",
             link: "https://www.worldwideworldrecords.com/post/fastest-time-to-solve-mirror-rubik-s-cube-blindfolded-using-one-hand#:~:text=THE%20WORLD%20RECORD%20OF%20FASTEST,LATABARI%2C%20WEST%20BENGAL%20%2CINDIA." // TODO: Add the actual verification link
         },
         {
@@ -236,7 +236,7 @@ document.addEventListener('DOMContentLoaded', function() {
             issuer: "COPI KGEC, IMAGEIDGP LAB",
             date: "3rd July 2025",
             description: "This certificate is awarded to Bikram Soren, in recognition of successfully completing a research internship at the ImageIDGP Lab, showcasing dedication, expertise, and outstanding contributions to the field.",
-            image: "assets/imageidgp.png",
+            image: "assets/C_imageidgp.png",
             link: "https://drive.google.com/file/d/1_cireUMoieAfn4P65pa9ipG3Xjcw_WoH/view?usp=sharing"
         }
     ];
