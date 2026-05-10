@@ -73,6 +73,8 @@ body {
     line-height: 1.6;
     overflow-x: hidden;
     transition: background-color 0.4s, color 0.4s;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
 }
 
 .container {
@@ -115,7 +117,9 @@ body {
     transition: background-color 0.3s, color 0.3s;
     white-space: nowrap;
     position: relative;
-    color: var(--text-secondary);
+    color: rgba(230,241,255,0.72);
+    filter:
+    drop-shadow(0 0 4px rgba(0,255,255,0.18));
 }
 
 .sidebar li::before {
@@ -131,16 +135,20 @@ body {
     box-shadow: 0 0 10px var(--accent);
 }
 
-.sidebar li:hover, .sidebar li.active {
+.sidebar li:hover,
+.sidebar li.active {
+
     background:
     linear-gradient(
         90deg,
-        rgba(0,255,255,0.18),
-        rgba(0,255,255,0.05)
+        rgba(0,255,255,0.16),
+        rgba(0,255,255,0.04)
     );
 
+    color: #ffffff;
+
     box-shadow:
-    inset 0 0 12px rgba(0,255,255,0.12);
+    inset 0 0 15px rgba(0,255,255,0.08);
 }
 
 .sidebar li.active::before { transform: scaleY(1); }
@@ -177,8 +185,7 @@ body {
     position: relative;
     padding-bottom: 1rem;
     text-shadow:
-    0 0 5px rgba(0,247,255,0.4),
-    0 0 10px rgba(0,247,255,0.25);
+    0 0 6px rgba(0,247,255,0.22);
 }
 
 .typing-text {
@@ -283,11 +290,20 @@ body {
 }
 
 .tab-btn.active {
-    background: var(--accent);
-    color: var(--text-primary);
-    box-shadow: 0 0 15px var(--accent);
-}
+    background: linear-gradient(
+        135deg,
+        #00eaff,
+        #00c3ff
+    );
 
+    color: #041018;
+
+    font-weight: 700;
+
+    box-shadow:
+    0 0 10px rgba(0,234,255,0.45),
+    0 0 25px rgba(0,234,255,0.18);
+}
 .projects-container { display: none; }
 .projects-container.active { display: block; }
 
@@ -298,7 +314,7 @@ body {
 }
 
 .project-card {
-    background: var(--card-bg);
+    background: linear-gradient(     145deg,     rgba(8,15,35,0.92),     rgba(4,10,24,0.96) );
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-radius: 15px;
@@ -309,7 +325,16 @@ body {
     position: relative;
     overflow: hidden;
 }
+.project-card:hover,
+.achievement-card:hover,
+.skill-category:hover {
 
+    border-color: rgba(0,255,255,0.45);
+
+    box-shadow:
+    0 0 12px rgba(0,255,255,0.12),
+    0 0 28px rgba(0,255,255,0.08);
+}
 .project-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 8px 32px 0 rgba(0, 240, 255, 0.15), 0 15px 40px var(--shadow-color);
@@ -322,18 +347,43 @@ body {
 .project-title {
     font-size: 1.3rem;
     margin-bottom: 0.5rem;
-    color: var(--text-primary);
+    color: #f4faff;
+
+    font-weight: 700;
+
+    letter-spacing: 0.3px;
     text-shadow: none;
-    font-weight: 600;
 }
 .project-description {
-    color: var(--text-secondary);
-    margin-bottom: 1rem;
-    text-shadow: none;
-    font-weight: 400;
+    color: rgba(230,241,255,0.78);
+
+    line-height: 1.8;
+
+    font-size: 1rem;
 }
 .project-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
-.project-tag { background-color: var(--accent-secondary); color: var(--text-primary); padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.8rem; }
+/* .project-tag { background-color: var(--accent-secondary); color: var(--text-primary); padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.8rem; } */
+.project-tag {
+    background: rgba(0,255,170,0.12);
+
+    color: #00ffbf;
+
+    border: 1px solid rgba(0,255,170,0.35);
+
+    padding: 0.45rem 0.9rem;
+
+    border-radius: 30px;
+
+    font-size: 0.82rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+
+    box-shadow:
+    inset 0 0 8px rgba(0,255,170,0.08),
+    0 0 8px rgba(0,255,170,0.08);
+}
 .project-links { display: flex; gap: 1rem; margin-top: auto; }
 .project-link { text-decoration: none; color: var(--accent); font-weight: 600; transition: letter-spacing 0.3s; }
 .project-link:hover { letter-spacing: 1px; }
@@ -411,7 +461,7 @@ body {
 }
 
 .timeline-content {
-    background: var(--card-bg);
+    background: linear-gradient(     145deg,     rgba(8,15,35,0.92),     rgba(4,10,24,0.96) );
     padding: 1.5rem;
     border-radius: 15px;
     border: 1px solid var(--border-color);
@@ -448,7 +498,7 @@ body {
 }
 
 .skill-category {
-    background: var(--card-bg);
+    background: linear-gradient(     145deg,     rgba(8,15,35,0.92),     rgba(4,10,24,0.96) );
     border-radius: 15px;
     padding: 2rem;
     border: 1px solid var(--border-color);
@@ -650,7 +700,7 @@ body.light-theme .fa-sun {
 }
 
 .achievement-card {
-    background: var(--card-bg);
+    background: linear-gradient(     145deg,     rgba(8,15,35,0.92),     rgba(4,10,24,0.96) );
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-radius: 15px;
