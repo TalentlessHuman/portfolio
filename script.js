@@ -236,7 +236,7 @@ document.addEventListener('DOMContentLoaded', function() {
             issuer: "COPI KGEC, IMAGEIDGP LAB",
             date: "3rd July 2025",
             description: "This certificate is awarded to Bikram Soren, in recognition of successfully completing a research internship at the ImageIDGP Lab, showcasing dedication, expertise, and outstanding contributions to the field.",
-            image: "assets/C_imageidgp.png",
+            image: "assets/C_imageidgp.jpg",
             link: "https://drive.google.com/file/d/1_cireUMoieAfn4P65pa9ipG3Xjcw_WoH/view?usp=drive_link"
         },
         {
