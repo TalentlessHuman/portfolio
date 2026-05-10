@@ -31,12 +31,20 @@ body.light-theme {
 
     --accent-tint: rgba(0,183,255,0.08);
 
-    --card-bg: rgba(255,255,255,0.72);
+    --card-bg: rgba(255,255,255,0.92);
 
     --shadow-color: rgba(15,23,42,0.08);
 
     --border-color: rgba(0,183,255,0.12);
 }
+
+body.light-theme * {
+
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+
 body.light-theme {
 
     background:
@@ -55,6 +63,52 @@ body.light-theme {
         #eaf3ff 100%
     );
 }
+
+body.light-theme {
+
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+}
+
+body.light-theme .sidebar li {
+
+    color: #64748b;
+}
+
+body.light-theme .sidebar li:hover,
+body.light-theme .sidebar li.active {
+
+    color: #0077ff;
+}
+
+body.light-theme .project-title,
+body.light-theme .timeline-title,
+body.light-theme .achievement-title {
+
+    color: #0f172a;
+
+    text-shadow: none;
+}
+
+body.light-theme .section-title,
+body.light-theme .typing-text {
+
+    color: #020617;
+
+    text-shadow:
+    0 0 8px rgba(0,183,255,0.08);
+}
+
+body.light-theme .project-description,
+body.light-theme .timeline-description,
+body.light-theme .achievement-description {
+
+    color: #334155;
+
+    opacity: 1;
+}
+
+
 
 body.light-theme::before {
 
@@ -101,18 +155,7 @@ body.light-theme .typing-text {
     0 0 8px rgba(0,183,255,0.12);
 }
 
-body.light-theme .project-tag {
 
-    background:
-    rgba(0,183,255,0.08);
-
-    color: #0077ff;
-
-    border:
-    1px solid rgba(0,183,255,0.12);
-
-    box-shadow: none;
-}
 
 body.light-theme .sidebar {
 
@@ -1058,8 +1101,38 @@ body.light-theme .fa-sun {
 }
 
 body.light-theme .project-tag {
-    color: #ffffff;
+
+    background:
+    rgba(0,183,255,0.08);
+
+    color: #0077ff;
+
+    border:
+    1px solid rgba(0,183,255,0.14);
+
+    font-weight: 700;
 }
+
+body.light-theme .tab-btn {
+
+    color: #334155;
+
+    font-weight: 600;
+}
+
+body.light-theme .tab-btn.active {
+
+    color: white;
+}
+
+body.light-theme .sidebar i {
+
+    opacity: 1;
+
+    filter: none;
+}
+
+
 
 /* Share Option */
 .modal {
