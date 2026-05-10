@@ -37,11 +37,115 @@ body.light-theme {
 
     --border-color: rgba(0,183,255,0.12);
 }
+body.light-theme .cyber-background span {
 
+    color: rgba(0,140,255,0.08);
+
+    text-shadow:
+    0 0 6px rgba(0,140,255,0.08);
+}
+.cyber-background {
+
+    filter: blur(0.3px);
+
+    opacity: 0.8;
+}
 body.light-theme * {
 
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
+}
+
+.cyber-background {
+
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.cyber-background span {
+
+    position: absolute;
+
+    color: rgba(0,255,255,0.08);
+
+    font-family: 'Courier New', monospace;
+
+    font-size: 1rem;
+
+    white-space: nowrap;
+
+    text-shadow:
+    0 0 8px rgba(0,255,255,0.12);
+
+    animation:
+    cyberFloat linear infinite;
+}
+
+.cyber-background span:nth-child(1) {
+    top: 10%;
+    left: -20%;
+    animation-duration: 18s;
+}
+
+.cyber-background span:nth-child(2) {
+    top: 20%;
+    left: -30%;
+    animation-duration: 22s;
+}
+
+.cyber-background span:nth-child(3) {
+    top: 35%;
+    left: -15%;
+    animation-duration: 17s;
+}
+
+.cyber-background span:nth-child(4) {
+    top: 50%;
+    left: -25%;
+    animation-duration: 25s;
+}
+
+.cyber-background span:nth-child(5) {
+    top: 65%;
+    left: -35%;
+    animation-duration: 20s;
+}
+
+.cyber-background span:nth-child(6) {
+    top: 75%;
+    left: -10%;
+    animation-duration: 19s;
+}
+
+.cyber-background span:nth-child(7) {
+    top: 85%;
+    left: -30%;
+    animation-duration: 23s;
+}
+
+.cyber-background span:nth-child(8) {
+    top: 42%;
+    left: -20%;
+    animation-duration: 21s;
+}
+
+.cyber-background span:nth-child(9) {
+    top: 58%;
+    left: -15%;
+    animation-duration: 26s;
+}
+
+.cyber-background span:nth-child(10) {
+    top: 30%;
+    left: -40%;
+    animation-duration: 24s;
 }
 
 
@@ -1515,5 +1619,27 @@ body.light-theme .sidebar i {
     to {
         opacity: 0;
         transform: scale(1.5);
+    }
+}
+
+
+@keyframes cyberFloat {
+
+    from {
+        transform: translateX(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(160vw);
+        opacity: 0;
     }
 }
