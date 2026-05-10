@@ -218,17 +218,101 @@ body {
     min-height: 80vh;
     gap: 3rem;
     flex-wrap: wrap; 
+    position: relative;
+    z-index: 2;
+}
+
+.profile-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .profile-image img {
     width: 320px;
     height: 320px;
+
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid var(--accent);
-    box-shadow: 0 0 15px rgba(0,247,255,0.6), 0 0 40px rgba(0,247,255,0.25), 0 0 80px rgba(0,247,255,0.1);
-    transition: transform 0.4s ease;
+
+    position: relative;
+    z-index: 2;
+
+    border: 4px solid rgba(0,255,255,0.45);
+
+    background: #081120;
+
+    transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+
     animation: float 6s ease-in-out infinite;
+
+    box-shadow:
+    0 0 20px rgba(0,255,255,0.45),
+    0 0 50px rgba(0,255,255,0.18),
+    0 0 100px rgba(0,255,255,0.08);
+}
+.profile-image::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 360px;
+    height: 360px;
+
+    border-radius: 50%;
+
+    background:
+    conic-gradient(
+        from 0deg,
+        transparent,
+        rgba(0,255,255,0.9),
+        transparent,
+        rgba(0,255,170,0.8),
+        transparent
+    );
+
+    animation: rotateRing 6s linear infinite;
+
+    filter: blur(2px);
+
+    opacity: 0.9;
+}
+.profile-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 420px;
+    height: 420px;
+
+    border-radius: 50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(0,255,255,0.18),
+        transparent 70%
+    );
+
+    z-index: 0;
+
+    animation: pulseAura 4s ease-in-out infinite;
+}
+.profile-image:hover img {
+
+    transform:
+    scale(1.04)
+    rotate(-1deg);
+
+    box-shadow:
+    0 0 30px rgba(0,255,255,0.7),
+    0 0 70px rgba(0,255,255,0.3),
+    0 0 140px rgba(0,255,255,0.12);
 }
 
 .profile-info {
@@ -1097,5 +1181,34 @@ body.light-theme .project-tag {
     
     .socials-side, .form-side {
         padding: 1.5rem;
+    }
+}
+
+@keyframes rotateRing {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulseAura {
+
+    0% {
+        transform: scale(0.95);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: scale(1.05);
+        opacity: 0.9;
+    }
+
+    100% {
+        transform: scale(0.95);
+        opacity: 0.5;
     }
 }
