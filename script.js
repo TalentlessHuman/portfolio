@@ -37,20 +37,36 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // TYPEWRITER EFFECT
     const typingText = document.querySelector('.typing-text');
+    
     if (typingText) {
-        const text = "Hi, It's Bikram Soren";
+        const text = "Hi, It's<br>Bikram Soren";
+    
         let i = 0;
+    
         typingText.innerHTML = "";
+    
         function typeWriter() {
+    
             if (i < text.length) {
-                typingText.innerHTML += text.charAt(i);
-                i++;
+    
+                if (text.substring(i, i + 4) === "<br>") {
+    
+                    typingText.innerHTML += "<br>";
+                    i += 4;
+    
+                } else {
+    
+                    typingText.innerHTML += text.charAt(i);
+                    i++;
+    
+                }
+    
                 setTimeout(typeWriter, 100);
             }
         }
+    
         typeWriter();
     }
-
     // DYNAMIC CONTENT RENDERING 
 
     // 1. PROJECTS
