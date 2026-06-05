@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function() {
         { title: "Personal Portfolio Website", description: "A responsive portfolio built with HTML, CSS, and JavaScript.", tags: ["HTML", "CSS", "JavaScript"], image: "https://placehold.co/600x400/2C3E50/FFFFFF?text=Portfolio", status: "completed" },
         { title: "Cattlytix", description: "A dynamic form for research. Further details are confidential (For Now).", tags: ["HTML", "CSS", "JS", "Python", "Excel"], image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", status: "completed" },
         { title: "Gurukul Computer Academy", description: "I have developed a comprehensive website for Gurukul Computer Academy, a institution dedicated to providing quality computer education to students.", tags: ["HTML", "CSS", "JS"], image: "https://placehold.co/600x400/F1C40F/FFFFFF?text=GCA", status: "completed"},
-        {title: "RFID-Portfolio-Gemini-Opener", description: "An Arduino and Python-based system that uses RFID authentication to automatically launch predefined applications or websites, such as a personal portfolio or Google Gemini.", tags: ["Arduino", "Python", "RFID", "Automation", "IoT"], image: "https://placehold.co/600x400/d60d5d/FFFFFF?text=RFID-P-G-O", status: "completed"},
+        { title: "RFID-Portfolio-Gemini-Opener", description: "An Arduino and Python-based system that uses RFID authentication to automatically launch predefined applications or websites, such as a personal portfolio or Google Gemini.", tags: ["Arduino", "Python", "RFID", "Automation", "IoT"], image: "https://placehold.co/600x400/d60d5d/FFFFFF?text=RFID-P-G-O", status: "completed"},
         { title: "OncoSense", description: "An innovative oral cancer detection device. Further details are confidential (For Now).", tags: ["Python", "C", "C++", "Arduino", "TensorFlow"], image: "https://placehold.co/600x400/e74c3c/FFFFFF?text=OncoSense", status: "ongoing" },
         { title: "PorkPath-India", description: "Developed a value chain traceability system using blockchain technology to ensure transparency and security in supply chains. Further details are confidential (For Now).", tags: ["Blockchain", "Security", "Web3"], image: "https://placehold.co/600x400/3498db/FFFFFF?text=PorkPath-India", status: "completed" },
         { title: "Bollworm Counter", description: "An agricultural tech project to automatically count bollworms, aiding in pest control and crop management.", tags: ["HTML", "JS", "CSS", "Firebase", "Arduino", "C++"], image: "https://placehold.co/600x400/9b59b6/FFFFFF?text=Bollworm Counter", status: "completed" },
@@ -133,8 +133,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // WORK EXPERIENCE
     const workExperience = [
-        { title: "Junior Researcher", company: "National Institute of Biomedical Genomics", date: "Feb 2024 - Present", description: "Developed a functional prototype for cancer detection using data-driven techniques. Currently working on developing the prototype using IoT and Machine Learning to build intelligent and real-time responsive system." },
-        { title: "Full Stack Web & IoT Developer", company: "ImageIDGP Research Lab", date: "Jan 2025 - Present", description: "Working on multiple real-time IoT projects focused on smart systems and automation, while having successfully completed several full-stack web applications. Actively involved in mentoring juniors, guiding them through IoT development and hands-on implementation of various projects." },
+        { title: "Junior Researcher", company: "National Institute of Biomedical Genomics", date: "Feb 2024 - June 2026", description: "Developed a functional prototype for cancer detection using data-driven techniques. Currently working on developing the prototype using IoT and Machine Learning to build intelligent and real-time responsive system." },
+        { title: "Full Stack Web & IoT Developer", company: "ImageIDGP Research Lab", date: "Jan 2025 - June 2026", description: "Working on multiple real-time IoT projects focused on smart systems and automation, while having successfully completed several full-stack web applications. Actively involved in mentoring juniors, guiding them through IoT development and hands-on implementation of various projects." },
         { title: "Convenor", company: "Infinitio (Math Club of KGEC)", date: "July 2025 - June 2026", description: "Leading the mathematics club of Kalyani Government Engineering College as the Convenor. Responsible for planning and executing all club activities, workshops, and events." },
         { title: "Convenor", company: "Les Quizerables (Quiz Club of KGEC)", date: "July 2025 - June 2026", description: "Holding the position of Convenor for the quiz club of Kalyani Government Engineering College. Responsible for organizing quizzes, managing club operations, and promoting a vibrant quizzing culture." },
         { title: "NSS Program Coordinator & NSS Lead", company: "NSS Unit-KGEC", date: "July 2024 - June 2026", description: "Serving as the Program Coordinator and Student Lead of Volunteers in the NSS unit, responsible for guiding team members in social service activities. Actively organizing and managing community outreach programs to ensure effective participation and impact." }
@@ -158,6 +158,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // EDUCATION
     const education = [
+        { degree: "M. Tech in Biomedical Engineering", university: "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY", date: "2026 - 2028", description: "Got accepted for M. Tech in BM." },
         { degree: "B. Tech in Information Technology", university: "KALYANI GOVERNMENT ENGINEERING COLLEGE", date: "2022 - 2026", description: "Currently pursuing my bachelor's degree." },
         { degree: "Intermediate (H.S.)", university: "UNION ACADEMY, KALCHINI", date: "2020 - 2022", description: "Percentage: 85.40%" },
         { degree: "Matriculation", university: "UNION ACADEMY, KALCHINI", date: "2013 - 2020", description: "Percentage: 91.00%" }
@@ -232,22 +233,6 @@ document.addEventListener('DOMContentLoaded', function() {
     // ACHIEVEMENTS & CERTIFICATIONS
     const achievements = [
         {
-            title: "CERTIFICATE: COURSE COMPLETION",
-            issuer: "GeeksforGeeks",
-            date: "June 2024 - Dec 2024",
-            description: "Successfully completed a 22-week course on GfG 160 - 160 Days of Problem Solving (With Summer Workshops).",
-            image: "assets/C_160gfg.png",
-            link: "https://media.geeksforgeeks.org/courses/certificates/8b2c25bab599842a7046fcad61c5d4e9.pdf" // TODO: Add the actual verification link
-        },
-        {
-            title: "FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND",
-            issuer: "World Wide Book of Records",
-            date: "July 2022",
-            description: "THE WORLD RECORD OF FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IS ACHIEVED BY BIKRAM SOREN ON 27 JULY 2022 IN UTTAR LATABARI, WEST BENGAL ,INDIA. HE (Born 10 March, 2005) SOLVED MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IN 4 MINUTES 56.70 SECONDS AND HAS SET A RECORD FOR THE WORLDWIDE BOOK OF RECORDS.",
-            image: "assets/A_wwbor.png",
-            link: "https://www.worldwideworldrecords.com/post/fastest-time-to-solve-mirror-rubik-s-cube-blindfolded-using-one-hand#:~:text=THE%20WORLD%20RECORD%20OF%20FASTEST,LATABARI%2C%20WEST%20BENGAL%20%2CINDIA." // TODO: Add the actual verification link
-        },
-        {
             title: "CERTIFICATE OF COMPLETION OF A RESEARCH INTERNSHIP AT THE IMAGEIDGP LAB",
             issuer: "COPI KGEC, IMAGEIDGP LAB",
             date: "3rd July 2025",
@@ -278,6 +263,14 @@ document.addEventListener('DOMContentLoaded', function() {
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Bollworm Counter', an IoT-based agricultural pest monitoring system. The project highlighted expertise in embedded systems, ESP8266 programming, IR sensor integration, GSM communication, and real-time automated pest detection and alert systems.",
             image: "assets/C_Bollworm_Counter.jpeg",
             link: "https://drive.google.com/file/d/165Bq6JS5oWveR42F8d0cNh7yIQl3qIzT/view?usp=drive_link"
+        },
+        {
+            title: "FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND",
+            issuer: "World Wide Book of Records",
+            date: "July 2022",
+            description: "THE WORLD RECORD OF FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IS ACHIEVED BY BIKRAM SOREN ON 27 JULY 2022 IN UTTAR LATABARI, WEST BENGAL ,INDIA. HE (Born 10 March, 2005) SOLVED MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IN 4 MINUTES 56.70 SECONDS AND HAS SET A RECORD FOR THE WORLDWIDE BOOK OF RECORDS.",
+            image: "assets/A_wwbor.png",
+            link: "https://www.worldwideworldrecords.com/post/fastest-time-to-solve-mirror-rubik-s-cube-blindfolded-using-one-hand#:~:text=THE%20WORLD%20RECORD%20OF%20FASTEST,LATABARI%2C%20WEST%20BENGAL%20%2CINDIA." // TODO: Add the actual verification link
         }
     ];
 
