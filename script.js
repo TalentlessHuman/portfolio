@@ -242,7 +242,7 @@ document.addEventListener('DOMContentLoaded', function() {
             link: "https://drive.google.com/file/d/1CaCzByIqbuZ6DsmUO451ZZPsKKDnBNMy/view?usp=sharing"
         },
         {
-            title: "PORKPATH – BLOCKCHAIN BASED TRACEABILITY SYSTEM (FORMERLY KNOWN AS PORKVALITY)",
+            title: "PORKPATH – BLOCKCHAIN BASED TRACEABILITY SYSTEM",
             issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
             date: "December 2025",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PorkVality', a blockchain-based traceability system for the pork value chain. The project showcased expertise in blockchain architecture, backend development, QR-based product tracking, custom mining implementation, and secure immutable record management.",
@@ -258,12 +258,28 @@ document.addEventListener('DOMContentLoaded', function() {
             link: "https://drive.google.com/file/d/1cxt5Wk9_IOepUM3KrQD0ibbKTY4Hc_x2/view?usp=drive_link"
         },
         {
-            title: "BOLLWORM COUNTER – IOT BASED SMART AGRICULTURAL PEST MANAGEMENT SYSTEM",
+            title: "BOLLWORM COUNTER & ALERT SYSTEM – IOT BASED SMART AGRICULTURAL PEST MANAGEMENT SYSTEM",
             issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
             date: "November 2025",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Bollworm Counter', an IoT-based agricultural pest monitoring system. The project highlighted expertise in embedded systems, ESP8266 programming, IR sensor integration, GSM communication, and real-time automated pest detection and alert systems.",
-            image: "assets/C_Bollworm_Counter.jpeg",
-            link: "https://drive.google.com/file/d/165Bq6JS5oWveR42F8d0cNh7yIQl3qIzT/view?usp=drive_link"
+            image: "assets/C_BCandAS.jpeg",
+            link: "https://drive.google.com/file/d/12Ka3FqsPlYdmJMnK96z-tRQzuYuxX7a3/view?usp=drive_link"
+        },
+        {
+            title: "TERAI-IFS – DECISION SUPPORT SYSTEM FOR INTEGRATED FARMING SYSTEM",
+            issuer: "Kalyani Government Engineering College",
+            date: "May 2026",
+            description: "This certificate is awarded to Bikram Soren for successfully completing the project 'Terai-IFS', an advanced web-based agricultural planning and financial forecasting platform. The project highlighted expertise in full-stack web development (React.js, Node.js, Express.js, MongoDB), complex algorithmic logic design, interactive data visualization, and client-side automated PDF report generation.",
+            image: "assets/C_TeraiIFS.jpeg",
+            link: "https://drive.google.com/file/d/1ZEIkVUkgaPP3QD8fw0mQiKLdjU03yGgN/view?usp=drive_link"
+        },
+        {
+            title: "PIGINSEMINATION MOBILE APPLICATION & OPTIMIZATION SYSTEM – AI IN PIG",
+            issuer: "Kalyani Government Engineering College, ImageIDGP Lab",
+            date: "June 2026",
+            description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PigInsemination', a specialized mobile solution for livestock reproductive tracking. The project highlighted expertise in full-stack Android development, SDK migration to target contemporary frameworks (API Level 35), advanced layout component refactoring, custom view engineering, and secure cryptographic keystore deployment to the Google Play Store.",
+            image: "assets/C_PigInsemination.jpeg",
+            link: "https://drive.google.com/file/d/1La-9fHiT8_z29r6Kk6ImHKAHU3K85RZX/view?usp=drive_link"
         },
         {
             title: "FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND",
