@@ -234,16 +234,16 @@ document.addEventListener('DOMContentLoaded', function() {
     // ACHIEVEMENTS & CERTIFICATIONS
     const achievements = [
         {
-            title: "CERTIFICATE OF COMPLETION OF A RESEARCH INTERNSHIP AT THE IMAGEIDGP LAB",
-            issuer: "COPI KGEC, ImageIDGP Laboratory",
+            title: "CERTIFICATE OF COMPLETION OF A RESEARCH & DEVELOPMENT INTERNSHIP AT THE IMAGEIDGP LABORATORY",
+            issuer: "ImageIDGP Laboratory, Kalyani Government Engineering College",
             date: "3rd July 2025",
             description: "This certificate is awarded to Bikram Soren, in recognition of successfully completing a research internship at the ImageIDGP Lab, showcasing dedication, expertise, and outstanding contributions to the field.",
             image: "assets/C_imageidgp.jpg",
             link: "https://drive.google.com/file/d/1CaCzByIqbuZ6DsmUO451ZZPsKKDnBNMy/view?usp=sharing"
         },
         {
-            title: "PORKPATH – BLOCKCHAIN BASED TRACEABILITY SYSTEM",
-            issuer: "Kalyani Government Engineering College, ImageIDGP Laboratory",
+            title: "PORKPATH-INDIA – BLOCKCHAIN BASED TRACEABILITY SYSTEM",
+            issuer: "ICAR-National Research Centre on Pig, Kalyani Government Engineering College, ImageIDGP Laboratory",
             date: "December 2025",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PorkVality', a blockchain-based traceability system for the pork value chain. The project showcased expertise in blockchain architecture, backend development, QR-based product tracking, custom mining implementation, and secure immutable record management.",
             image: "assets/C_PorkPath.jpeg",
@@ -251,7 +251,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             title: "CATTLYTIX – ADVANCED ANALYTICS FOR NON-PRODUCTIVE CATTLE MANAGEMENT",
-            issuer: "Kalyani Government Engineering College, ImageIDGP Laboratory",
+            issuer: "ICAR-Agricultural Technology Application Research Institute, Kolkata, Kalyani Government Engineering College, ImageIDGP Laboratory",
             date: "January 2026",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Cattlytix', a specialized analytics platform for non-productive cattle management. The project demonstrated strong expertise in software architecture, backend development, offline-capable analytics systems, and livestock data management solutions.",
             image: "assets/C_Cattlytix.jpeg",
@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             title: "TERAI-IFS – DECISION SUPPORT SYSTEM FOR INTEGRATED FARMING SYSTEM",
-            issuer: "Kalyani Government Engineering College, ImageIDGP Laboratory",
+            issuer: "Uttar Banga Krishi Viswavidyalaya, Kalyani Government Engineering College, ImageIDGP Laboratory",
             date: "May 2026",
             description: "This certificate is awarded to Bikram Soren for successfully completing the project 'Terai-IFS', an advanced web-based agricultural planning and financial forecasting platform. The project highlighted expertise in full-stack web development (React.js, Node.js, Express.js, MongoDB), complex algorithmic logic design, interactive data visualization, and client-side automated PDF report generation.",
             image: "assets/C_TeraiIFS.jpeg",
@@ -275,7 +275,7 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             title: "PIGINSEMINATION MOBILE APPLICATION & OPTIMIZATION SYSTEM – AI IN PIG",
-            issuer: "Kalyani Government Engineering College, ImageIDGP Laboratory",
+            issuer: "ICAR-National Research Centre on Pig, Kalyani Government Engineering College, ImageIDGP Laboratory",
             date: "June 2026",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PigInsemination', a specialized mobile solution for livestock reproductive tracking. The project highlighted expertise in full-stack Android development, SDK migration to target contemporary frameworks (API Level 35), advanced layout component refactoring, custom view engineering, and secure cryptographic keystore deployment to the Google Play Store.",
             image: "assets/C_PigInsemination.jpeg",
