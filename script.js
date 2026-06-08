@@ -220,16 +220,55 @@ document.addEventListener('DOMContentLoaded', function() {
     const completedProjects = projects.filter(p => p.status === 'completed');
     const ongoingProjects = projects.filter(p => p.status === 'ongoing');
 
+    // const createProjectCard = (project) => {
+    //     const projectCard = document.createElement('div');
+    //     projectCard.className = 'project-card hidden';
+    //     projectCard.innerHTML = `
+    //         <div class="project-image"><img src="${project.image}" alt="${project.title}"></div>
+    //         <div class="project-info">
+    //             <h3 class="project-title">${project.title}</h3>
+    //             <p class="project-description">${project.description}</p>
+    //             <div class="project-tags">${project.tags.map(tag => `<span class="project-tag">${tag}</span>`).join('')}</div>
+    //         </div>`;
+    //     return projectCard;
+    // };
     const createProjectCard = (project) => {
         const projectCard = document.createElement('div');
         projectCard.className = 'project-card hidden';
+    
         projectCard.innerHTML = `
-            <div class="project-image"><img src="${project.image}" alt="${project.title}"></div>
+            <div class="project-image">
+                <img src="${project.image}" alt="${project.title}">
+            </div>
+    
             <div class="project-info">
+    
                 <h3 class="project-title">${project.title}</h3>
+    
+                ${project.affiliations ? `
+                <p class="project-affiliations">
+                    ${project.affiliations.join(" • ")}
+                </p>
+                ` : ""}
+    
+                ${project.copyright ? `
+                <p class="project-copyright">
+                    🛡 Copyright ${project.copyright.status}
+                    (${project.copyright.diaryNumber})
+                </p>
+                ` : ""}
+    
                 <p class="project-description">${project.description}</p>
-                <div class="project-tags">${project.tags.map(tag => `<span class="project-tag">${tag}</span>`).join('')}</div>
-            </div>`;
+    
+                <div class="project-tags">
+                    ${project.tags.map(tag =>
+                        `<span class="project-tag">${tag}</span>`
+                    ).join('')}
+                </div>
+    
+            </div>
+        `;
+    
         return projectCard;
     };
     // const createProjectCard = (project) => {
