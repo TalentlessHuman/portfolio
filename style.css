@@ -861,6 +861,20 @@ body {
     transform: translateX(100%);
 }
 
+.project-affiliations {
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.project-copyright {
+    font-size: 0.8rem;
+    color: #ffcc00;
+    font-weight: 600;
+    margin-bottom: 0.7rem;
+}
+
 /* Timeline (FIXED) */
 .timeline { 
     position: relative; 
