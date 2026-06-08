@@ -95,6 +95,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 "ImageIDGP Laboratory",
                 "Kalyani Government Engineering College"
             ],
+            copyright: { status: "Applied", diaryNumber: "SW-2840/2026-CO" },
             description: "A dynamic form for research. Further details are confidential (For Now).", 
             tags: ["HTML", "CSS", "JS", "Python", "Excel"], 
             image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", 
