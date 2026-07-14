@@ -361,14 +361,14 @@ document.addEventListener('DOMContentLoaded', function() {
             { name: "R", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg", note: "Basics" }
         ],
         "IoT & Hardware Engineering": [
-            { name: "PCB Design & Fabrication", icon: "https://cdn.simpleicons.org/altiumdesigner/A52B2A" },
+            { name: "PCB Design & Fabrication", icon: "https://img.icons8.com/external-flaticons-flat-flat-icons/64/external-circuit-board-electronic-engineering-flaticons-flat-flat-icons.png" },
             { name: "ESP32 Ecosystem", icon: "https://cdn.simpleicons.org/espressif/E7352C" },
             { name: "ESP8266 & D1 Mini", icon: "https://cdn.simpleicons.org/espressif/E7352C", note: "NodeMCU/WeMos" },
             { name: "Arduino Boards & IDE", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" }
         ],
         "EDA & CAD Software": [
             { name: "Proteus Design Suite", icon: "https://img.icons8.com/color/48/integrated-circuit.png" },
-            { name: "Xilinx Vivado / ISE", icon: "https://cdn.simpleicons.org/xilinx/74202C" },
+            { name: "Xilinx Vivado / ISE", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xilinx/xilinx-original.svg" },
             { name: "AutoCAD", icon: "https://cdn.simpleicons.org/autodesk/06B6C4" }
         ],
         "Mobile Development": [
@@ -382,7 +382,7 @@ document.addEventListener('DOMContentLoaded', function() {
             { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
             { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
             { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
-            { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-svgrepo-com.svg" },
+            { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
             { name: "Vue.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" }
         ],
         "Backend & Blockchain": [
