@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 "Kalyani Government Engineering College"
             ],
             copyright: { status: "Registered", diaryNumber: "SW-2026023341" },
-            description: "A specialized digital data entry and analysis system designed to collect, process, and analyze comprehensive spatial and socioeconomic data for non-productive cattle management within integrated farming systems.", 
+            description: "A specialized digital data entry and analysis system designed to collect and process comprehensive spatial and socioeconomic data from integrated farming systems.", 
             tags: ["HTML", "CSS", "JS", "Python", "Excel"], 
             image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", 
             status: "completed" 
@@ -402,6 +402,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // ACHIEVEMENTS & CERTIFICATIONS
     const achievements = [
+        {
+            title: "CATTLYTIX – REGISTERED COPYRIGHT BY COPYRIGHT OFFICE, GOVERNMENT OF INDIA",
+            issuer: "Copyright Office, Government Of India (in collaboration with Department of IT, KGEC & ICAR-ATARI)",
+            date: "14th July 2026",
+            description: "Official registration of copyright (Certificate No: SW-2026023341) for 'Cattlytix', a specialized digital data entry and analysis software system designed to collect, process, and analyze comprehensive spatial and socioeconomic data for non-productive cattle management within integrated farming systems.",
+            image: "assets/C_Cattlytix_Copyright.jpg", 
+            link: "https://drive.google.com/file/d/1LwP56yP1Ni1HyQv4EHvDxkj8Z4qAPKZY/view?usp=sharing" 
+        },
         {
             title: "CERTIFICATE OF COMPLETION OF A RESEARCH & DEVELOPMENT INTERNSHIP AT THE IMAGEIDGP LABORATORY",
             issuer: "ImageIDGP Laboratory, Kalyani Government Engineering College",
