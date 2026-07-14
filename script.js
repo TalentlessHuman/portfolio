@@ -328,7 +328,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // EDUCATION
     const education = [
-        { degree: "M. Tech in Biomedical Engineering", university: "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY", date: "2026 - 2028", description: "Currently pusrsuing my Master's degree" },
+        { degree: "M. Tech in Biomedical Engineering", university: "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY", date: "2026 - 2028", description: "Currently pursuing my Master's degree" },
         { degree: "B. Tech in Information Technology", university: "KALYANI GOVERNMENT ENGINEERING COLLEGE", date: "2022 - 2026", description: "Program completed; final semester results awaited." },
         { degree: "Intermediate (H.S.)", university: "UNION ACADEMY, KALCHINI", date: "2020 - 2022", description: "Percentage: 85.40%" },
         { degree: "Matriculation", university: "UNION ACADEMY, KALCHINI", date: "2013 - 2020", description: "Percentage: 91.00%" }
