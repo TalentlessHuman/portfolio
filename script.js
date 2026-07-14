@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 "ImageIDGP Laboratory",
                 "Kalyani Government Engineering College"
             ],
-            copyright: { status: "Applied", diaryNumber: "SW-12631/2026-CO" },
+            copyright: { status: "Applied(Scrutiny)", diaryNumber: "SW-12631/2026-CO" },
             description: "Blockchain-based farm-to-fork pork value chain traceability system ensuring transparency, security, and immutable tracking across the entire supply chain. Further details are confidential (For Now).",
             tags: ["Blockchain", "Security", "Web3"],
             image: "https://placehold.co/600x400/3498db/FFFFFF?text=PorkPath-India",
@@ -111,7 +111,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 "ImageIDGP Laboratory",
                 "Kalyani Government Engineering College"
             ],
-            copyright: { status: "Applied", diaryNumber: "SW-16412/2026-CO" },
+            copyright: { status: "Applied(Scrutiny)", diaryNumber: "SW-16412/2026-CO" },
             description: "Engineered a Decision Support System (DSS) for Integrated Farming Systems in the Terai region. Optimized resource allocation for farmers by 40% by building a logic-heavy web platform that provides data-driven agricultural insights.", 
             tags: ["React", "Node.js", "Express.js", "HTML", "CSS", "MongoDB"], 
             image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Terai-IFS", 
