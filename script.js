@@ -420,16 +420,16 @@ document.addEventListener('DOMContentLoaded', function() {
         },
         {
             title: "CERTIFICATE OF SERVICE AS CONVENOR OF LES QUIZERABLES (QUIZ CLUB OF KGEC)",
-            issuer: "Kalyani Government Engineering College (Government of West Bengal)",
-            date: "July 2026",
+            issuer: "Les Quizerables, Kalyani Government Engineering College",
+            date: "14th July 2026",
             description: "Awarded for successfully serving with distinction as the Convenor of LesQuizerables during the Academic Year 2025–2026. Demonstrated exemplary leadership and organizational skills in planning and coordinating intra-college and inter-college quiz competitions, managing club operations, and promoting a vibrant culture of learning and critical thinking.",
             image: "assets/C_Les_Quizerables.jpeg",
             link: "https://drive.google.com/file/d/1FE37UBLaY6ZgC9tLxm4kQWNYDjwmoqM-/view?usp=drive_link" 
         },
         {
             title: "CERTIFICATE OF SERVICE AS CONVENOR OF INFINITIO (MATHEMATICS CLUB OF KGEC)",
-            issuer: "Kalyani Government Engineering College (Government of West Bengal)",
-            date: "July 2026",
+            issuer: "Infinitio, Kalyani Government Engineering College",
+            date: "14th July 2026",
             description: "Awarded for successfully serving with distinction as the Convenor of Infinitio during the Academic Year 2025–2026. Demonstrated exemplary leadership in planning and organizing mathematics competitions, workshops, and academic events while promoting analytical thinking, problem-solving, and active student engagement.",
             image: "assets/C_Infinitio.jpeg",
             link: "https://drive.google.com/file/d/13r6EefpILhSggED7OQ-KK-zW1rtgRF8V/view?usp=drive_link" 
@@ -437,7 +437,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "PORKPATH-INDIA – BLOCKCHAIN BASED TRACEABILITY SYSTEM",
             issuer: "ICAR-National Research Centre on Pig, Kalyani Government Engineering College, ImageIDGP Laboratory",
-            date: "December 2025",
+            date: "8th June 2025",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PorkVality', a blockchain-based traceability system for the pork value chain. The project showcased expertise in blockchain architecture, backend development, QR-based product tracking, custom mining implementation, and secure immutable record management.",
             image: "assets/C_PorkPath.jpeg",
             link: "https://drive.google.com/file/d/10NWGbJ6YfZdNRhGQ_oq836JvbHDON8If/view?usp=drive_link"
@@ -445,7 +445,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "CATTLYTIX – ADVANCED ANALYTICS FOR NON-PRODUCTIVE CATTLE MANAGEMENT",
             issuer: "ICAR-Agricultural Technology Application Research Institute, Kolkata, Kalyani Government Engineering College, ImageIDGP Laboratory",
-            date: "January 2026",
+            date: "19th January 2026",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Cattlytix', a specialized analytics platform for non-productive cattle management. The project demonstrated strong expertise in software architecture, backend development, offline-capable analytics systems, and livestock data management solutions.",
             image: "assets/C_Cattlytix.jpeg",
             link: "https://drive.google.com/file/d/1cxt5Wk9_IOepUM3KrQD0ibbKTY4Hc_x2/view?usp=drive_link"
@@ -453,7 +453,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "BOLLWORM COUNTER & ALERT SYSTEM – IOT BASED SMART AGRICULTURAL PEST MANAGEMENT SYSTEM",
             issuer: "Kalyani Government Engineering College, ImageIDGP Laboratory",
-            date: "November 2025",
+            date: "8th June 2025",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'Bollworm Counter', an IoT-based agricultural pest monitoring system. The project highlighted expertise in embedded systems, ESP8266 programming, IR sensor integration, GSM communication, and real-time automated pest detection and alert systems.",
             image: "assets/C_BCandAS.jpeg",
             link: "https://drive.google.com/file/d/12Ka3FqsPlYdmJMnK96z-tRQzuYuxX7a3/view?usp=drive_link"
@@ -461,7 +461,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "TERAI-IFS – DECISION SUPPORT SYSTEM FOR INTEGRATED FARMING SYSTEM",
             issuer: "Uttar Banga Krishi Viswavidyalaya, Kalyani Government Engineering College, ImageIDGP Laboratory",
-            date: "May 2026",
+            date: "8th June 2026",
             description: "This certificate is awarded to Bikram Soren for successfully completing the project 'Terai-IFS', an advanced web-based agricultural planning and financial forecasting platform. The project highlighted expertise in full-stack web development (React.js, Node.js, Express.js, MongoDB), complex algorithmic logic design, interactive data visualization, and client-side automated PDF report generation.",
             image: "assets/C_TeraiIFS.jpeg",
             link: "https://drive.google.com/file/d/1ZEIkVUkgaPP3QD8fw0mQiKLdjU03yGgN/view?usp=drive_link"
@@ -469,7 +469,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "PIGINSEMINATION MOBILE APPLICATION & OPTIMIZATION SYSTEM – AI IN PIG",
             issuer: "ICAR-National Research Centre on Pig, Kalyani Government Engineering College, ImageIDGP Laboratory",
-            date: "June 2026",
+            date: "8th June 2026",
             description: "This certificate is awarded to Bikram Soren for successfully completing the innovative project 'PigInsemination', a specialized mobile solution for livestock reproductive tracking. The project highlighted expertise in full-stack Android development, SDK migration to target contemporary frameworks (API Level 35), advanced layout component refactoring, custom view engineering, and secure cryptographic keystore deployment to the Google Play Store.",
             image: "assets/C_PigInsemination.jpeg",
             link: "https://drive.google.com/file/d/1La-9fHiT8_z29r6Kk6ImHKAHU3K85RZX/view?usp=drive_link"
@@ -477,7 +477,7 @@ document.addEventListener('DOMContentLoaded', function() {
         {
             title: "FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND",
             issuer: "World Wide Book of Records",
-            date: "July 2022",
+            date: "27th July 2022",
             description: "THE WORLD RECORD OF FASTEST TIME TO SOLVE MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IS ACHIEVED BY BIKRAM SOREN ON 27 JULY 2022 IN UTTAR LATABARI, WEST BENGAL ,INDIA. HE (Born 10 March, 2005) SOLVED MIRROR RUBIK'S CUBE BLINDFOLDED USING ONE HAND IN 4 MINUTES 56.70 SECONDS AND HAS SET A RECORD FOR THE WORLDWIDE BOOK OF RECORDS.",
             image: "assets/A_wwbor.png",
             link: "https://www.worldwideworldrecords.com/post/fastest-time-to-solve-mirror-rubik-s-cube-blindfolded-using-one-hand#:~:text=THE%20WORLD%20RECORD%20OF%20FASTEST,LATABARI%2C%20WEST%20BENGAL%20%2CINDIA." // TODO: Add the actual verification link
