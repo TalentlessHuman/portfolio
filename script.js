@@ -419,6 +419,22 @@ document.addEventListener('DOMContentLoaded', function() {
             link: "https://drive.google.com/file/d/1CaCzByIqbuZ6DsmUO451ZZPsKKDnBNMy/view?usp=sharing"
         },
         {
+            title: "CERTIFICATE OF SERVICE AS CONVENOR OF LES QUIZERABLES (QUIZ CLUB OF KGEC)",
+            issuer: "Kalyani Government Engineering College (Government of West Bengal)",
+            date: "July 2026",
+            description: "Awarded for successfully serving with distinction as the Convenor of LesQuizerables during the Academic Year 2025–2026. Demonstrated exemplary leadership and organizational skills in planning and coordinating intra-college and inter-college quiz competitions, managing club operations, and promoting a vibrant culture of learning and critical thinking.",
+            image: "assets/C_Les_Quizerables.jpeg",
+            link: "https://drive.google.com/file/d/1FE37UBLaY6ZgC9tLxm4kQWNYDjwmoqM-/view?usp=drive_link" 
+        },
+        {
+            title: "CERTIFICATE OF SERVICE AS CONVENOR OF INFINITIO (MATHEMATICS CLUB OF KGEC)",
+            issuer: "Kalyani Government Engineering College (Government of West Bengal)",
+            date: "July 2026",
+            description: "Awarded for successfully serving with distinction as the Convenor of Infinitio during the Academic Year 2025–2026. Demonstrated exemplary leadership in planning and organizing mathematics competitions, workshops, and academic events while promoting analytical thinking, problem-solving, and active student engagement.",
+            image: "assets/C_Infinitio.jpeg",
+            link: "https://drive.google.com/file/d/13r6EefpILhSggED7OQ-KK-zW1rtgRF8V/view?usp=drive_link" 
+        },
+        {
             title: "PORKPATH-INDIA – BLOCKCHAIN BASED TRACEABILITY SYSTEM",
             issuer: "ICAR-National Research Centre on Pig, Kalyani Government Engineering College, ImageIDGP Laboratory",
             date: "December 2025",
