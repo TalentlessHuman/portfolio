@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 "ImageIDGP Laboratory",
                 "Kalyani Government Engineering College"
             ],
-            copyright: { status: "Registered", diaryNumber: "SW-2026023341" },
+            copyright: { status: "Registered", diaryNumber: "SW-2840/2026-CO" },
             description: "A specialized digital data entry and analysis system designed to collect and process comprehensive spatial and socioeconomic data from integrated farming systems.", 
             tags: ["HTML", "CSS", "JS", "Python", "Excel"], 
             image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", 
@@ -303,11 +303,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // WORK EXPERIENCE
     const workExperience = [
-        { title: "Researcher", company: "National Institute of Biomedical Genomics", date: "October 2023 - June 2026", description: "Developed a functional prototype for cancer detection using data-driven techniques. Currently working on developing the prototype using IoT and Machine Learning to build intelligent and real-time responsive system." },
-        { title: "Full Stack Web & IoT Developer", company: "ImageIDGP Research Laboratory", date: "Jan 2025 - June 2026", description: "Working on multiple real-time IoT projects focused on smart systems and automation, while having successfully completed several full-stack web applications. Actively involved in mentoring juniors, guiding them through IoT development and hands-on implementation of various projects." },
-        { title: "Convenor", company: "Infinitio (Math Club of KGEC)", date: "July 2025 - June 2026", description: "Leading the mathematics club of Kalyani Government Engineering College as the Convenor. Responsible for planning and executing all club activities, workshops, and events." },
-        { title: "Convenor", company: "Les Quizerables (Quiz Club of KGEC)", date: "July 2025 - June 2026", description: "Holding the position of Convenor for the quiz club of Kalyani Government Engineering College. Responsible for organizing quizzes, managing club operations, and promoting a vibrant quizzing culture." },
-        { title: "NSS Program Coordinator & NSS Lead", company: "NSS Unit-KGEC", date: "July 2024 - June 2026", description: "Serving as the Program Coordinator and Student Lead of Volunteers in the NSS unit, responsible for guiding team members in social service activities. Actively organizing and managing community outreach programs to ensure effective participation and impact." }
+        { title: "Researcher", company: "National Institute of Biomedical Genomics", date: "October 2023 - June 2026", description: "Developed a functional prototype for cancer detection using data-driven techniques. Engineered an intelligent, real-time responsive screening system integrating IoT hardware architectures and Machine Learning frameworks." },
+        { title: "Full Stack Web & IoT Developer", company: "ImageIDGP Research Laboratory", date: "Jan 2025 - June 2026", description: "Architected multiple real-time Software as well as IoT projects focused on smart systems and automation, alongside deploying several production-ready full-stack web applications. Actively mentored juniors, guiding them through hardware prototyping and hands-on software implementations." },
+        { title: "Convenor", company: "Infinitio (Math Club of KGEC)", date: "July 2025 - July 2026", description: "Led the mathematics club of Kalyani Government Engineering College as the Convenor. Oversear the strategic planning, budgeting, and execution of all technical workshops, competitive events, and club activities." },
+        { title: "Convenor", company: "Les Quizerables (Quiz Club of KGEC)", date: "July 2025 - July 2026", description: "Served as the Convenor for the official quiz club of Kalyani Government Engineering College. Organized large-scale intra and inter-college quiz competitions, managed core operations, and successfully cultivated a vibrant quizzing culture." },
+        { title: "NSS Program Coordinator & NSS Lead", company: "NSS Unit-KGEC", date: "July 2024 - July 2026", description: "Served as the Student Program Coordinator and Lead Volunter. Directed a large volunteer team in executing structural social service initiatives and community outreach programs, maximizing regional engagement and impact." }
     ];
     const experienceTimeline = document.getElementById('experience-timeline');
     if (experienceTimeline) {
@@ -328,8 +328,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // EDUCATION
     const education = [
-        { degree: "M. Tech in Biomedical Engineering", university: "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY", date: "2026 - 2028", description: "Got accepted for M. Tech in BM." },
-        { degree: "B. Tech in Information Technology", university: "KALYANI GOVERNMENT ENGINEERING COLLEGE", date: "2022 - 2026", description: "Currently pursuing my bachelor's degree." },
+        { degree: "M. Tech in Biomedical Engineering", university: "INDIAN INSTITUTE OF TECHNOLOGY BOMBAY", date: "2026 - 2028", description: "Currently pusrsuing my Master's degree" },
+        { degree: "B. Tech in Information Technology", university: "KALYANI GOVERNMENT ENGINEERING COLLEGE", date: "2022 - 2026", description: "Program completed; final semester results awaited." },
         { degree: "Intermediate (H.S.)", university: "UNION ACADEMY, KALCHINI", date: "2020 - 2022", description: "Percentage: 85.40%" },
         { degree: "Matriculation", university: "UNION ACADEMY, KALCHINI", date: "2013 - 2020", description: "Percentage: 91.00%" }
     ];
@@ -352,16 +352,44 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // SKILLS
     const skills = {
+        "Programming Languages": [
+            { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+            { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+            { name: "C++", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" },
+            { name: "C", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" },
+            { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
+            { name: "R", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg", note: "Basics" }
+        ],
+        "IoT & Hardware Engineering": [
+            { name: "PCB Design & Fabrication", icon: "https://cdn.simpleicons.org/altiumdesigner/A52B2A" },
+            { name: "ESP32 Ecosystem", icon: "https://cdn.simpleicons.org/espressif/E7352C" },
+            { name: "ESP8266 & D1 Mini", icon: "https://cdn.simpleicons.org/espressif/E7352C", note: "NodeMCU/WeMos" },
+            { name: "Arduino Boards & IDE", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" }
+        ],
+        "EDA & CAD Software": [
+            { name: "Proteus Design Suite", icon: "https://img.icons8.com/color/48/integrated-circuit.png" },
+            { name: "Xilinx Vivado / ISE", icon: "https://cdn.simpleicons.org/xilinx/74202C" },
+            { name: "AutoCAD", icon: "https://cdn.simpleicons.org/autodesk/06B6C4" }
+        ],
+        "Mobile Development": [
+            { name: "Android SDK", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" },
+            { name: "React Native", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+            { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
+            { name: "Kotlin", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" }
+        ],
         "Frontend": [
             { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
             { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
             { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
-            { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" }
+            { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+            { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-svgrepo-com.svg" },
+            { name: "Vue.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" }
         ],
-        "Backend": [
-            { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+        "Backend & Blockchain": [
             { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
-            { name: "Express.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" }
+            { name: "Express.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
+            { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+            { name: "Blockchain / Web3", icon: "https://cdn.simpleicons.org/blockchaindotcom/133A8D" }
         ],
         "Database": [
             { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"},
@@ -369,21 +397,18 @@ document.addEventListener('DOMContentLoaded', function() {
             { name: "SQLite", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" },
             { name: "Excel", icon: "https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" }
         ],
-        "Deployment": [
-            { name: "Vercel", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
-            { name: "Render", icon: "https://cdn.simpleicons.org/render/46E3B7" },
-            { name: "GitHub Pages", icon: "https://upload.wikimedia.org/wikipedia/commons/2/24/Github_logo_svg.svg" } // Optional, since you use Git
-        ],
-        "Tools & Research": [
+        "Core CS & Research": [
+            { name: "Data Structures & Algorithms", icon: "https://img.icons8.com/external-flaticons-flat-flat-icons/64/external-algorithms-data-analytics-flaticons-flat-flat-icons.png" },
+            { name: "Computer Vision", icon: "https://img.icons8.com/ios-filled/50/eye-checked.png" },
             { name: "TensorFlow", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
-            { name: "OpenCV", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" },
-            { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
-            { name: "Gemini", icon: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" },
-            { name: "ChatGPT", icon: "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" },
-            { name: "GitHub Copilot", icon: "https://registry.npmmirror.com/@lobehub/icons-static-png/1.75.0/files/dark/githubcopilot.png" }
+            { name: "OpenCV", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" }
+        ],
+        "Deployment & Tools": [
+            { name: "Git & GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
+            { name: "Vercel", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
+            { name: "Render", icon: "https://cdn.simpleicons.org/render/46E3B7" }
         ]
     };
-
     const skillsContainer = document.querySelector('.skills-container');
     if (skillsContainer) {
         skillsContainer.innerHTML = '';
@@ -406,7 +431,7 @@ document.addEventListener('DOMContentLoaded', function() {
             title: "CATTLYTIX – REGISTERED COPYRIGHT BY COPYRIGHT OFFICE, GOVERNMENT OF INDIA",
             issuer: "Copyright Office, Government Of India (in collaboration with Department of IT, KGEC & ICAR-ATARI)",
             date: "14th July 2026",
-            description: "Official registration of copyright (Certificate No: SW-2026023341) for 'Cattlytix', a specialized digital data entry and analysis software system designed to collect, process, and analyze comprehensive spatial and socioeconomic data for non-productive cattle management within integrated farming systems.",
+            description: "Official registration of copyright (Certificate No: SW-2840/2026-CO) for 'Cattlytix', a specialized digital data entry and analysis software system designed to collect, process, and analyze comprehensive spatial and socioeconomic data for non-productive cattle management within integrated farming systems.",
             image: "assets/C_Cattlytix_Copyright.jpg", 
             link: "https://drive.google.com/file/d/1LwP56yP1Ni1HyQv4EHvDxkj8Z4qAPKZY/view?usp=sharing" 
         },
