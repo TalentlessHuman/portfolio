@@ -79,38 +79,17 @@ document.addEventListener('DOMContentLoaded', function() {
     // ];
     const projects = [
         { 
-            title: "Personal Portfolio Website", 
-            affiliations: [
-                "Independent"
-            ],
-            description: "A responsive portfolio built with HTML, CSS, and JavaScript.", 
-            tags: ["HTML", "CSS", "JavaScript"], 
-            image: "https://placehold.co/600x400/2C3E50/FFFFFF?text=Portfolio", 
-            status: "completed" 
-        },
-        { 
             title: "Cattlytix", 
             affiliations: [
                 "ICAR-Agricultural Technology Application Research Institute, Kolkata",
                 "ImageIDGP Laboratory",
                 "Kalyani Government Engineering College"
             ],
-            copyright: { status: "Applied", diaryNumber: "SW-2840/2026-CO" },
-            description: "A dynamic form for research. Further details are confidential (For Now).", 
+            copyright: { status: "Registered", diaryNumber: "SW-2026023341" },
+            description: "A specialized digital data entry and analysis system designed to collect, process, and analyze comprehensive spatial and socioeconomic data for non-productive cattle management within integrated farming systems.", 
             tags: ["HTML", "CSS", "JS", "Python", "Excel"], 
             image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Cattlytix", 
             status: "completed" 
-        },
-        { 
-            title: "OncoSense", 
-            affiliations: [
-                "National Institute of Biomedical Genomics, Kalyani",
-                "Kalyani Government Engineering College"
-            ],
-            description: "An innovative oral cancer detection device. Further details are confidential (For Now).", 
-            tags: ["Python", "C", "C++", "Arduino", "TensorFlow"], 
-            image: "https://placehold.co/600x400/e74c3c/FFFFFF?text=OncoSense", 
-            status: "ongoing" 
         },
         {
             title: "PorkPath-India",
@@ -126,6 +105,30 @@ document.addEventListener('DOMContentLoaded', function() {
             status: "completed"
         },
         { 
+            title: "Terai-IFS",
+            affiliations: [
+                "Uttar Banga Krishi Vishwavidyalaya",
+                "ImageIDGP Laboratory",
+                "Kalyani Government Engineering College"
+            ],
+            copyright: { status: "Applied", diaryNumber: "SW-16412/2026-CO" },
+            description: "Engineered a Decision Support System (DSS) for Integrated Farming Systems in the Terai region. Optimized resource allocation for farmers by 40% by building a logic-heavy web platform that provides data-driven agricultural insights.", 
+            tags: ["React", "Node.js", "Express.js", "HTML", "CSS", "MongoDB"], 
+            image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Terai-IFS", 
+            status: "completed" 
+        },
+        { 
+            title: "OncoSense", 
+            affiliations: [
+                "National Institute of Biomedical Genomics, Kalyani",
+                "Kalyani Government Engineering College"
+            ],
+            description: "An innovative oral cancer detection device. Further details are confidential (For Now).", 
+            tags: ["Python", "C", "C++", "Arduino", "TensorFlow"], 
+            image: "https://placehold.co/600x400/e74c3c/FFFFFF?text=OncoSense", 
+            status: "ongoing" 
+        },
+        { 
             title: "Bollworm Counter & Alert System", 
             affiliations: [
                 "ImageIDGP Laboratory",
@@ -137,26 +140,13 @@ document.addEventListener('DOMContentLoaded', function() {
             status: "completed" 
         },
         { 
-            title: "B Bank", 
+            title: "Personal Portfolio Website", 
             affiliations: [
                 "Independent"
             ],
-            description: "An Smart Expenses Management Application. [Version 1.4]", 
-            tags: ["React", "Node.js", "HTML", "CSS", "MongoDB"], 
-            image: "https://placehold.co/600x400/3177e8/FFFFFF?text=B Bank", 
-            status: "completed" 
-        },
-        { 
-            title: "Terai-IFS",
-            affiliations: [
-                "Uttar Banga Krishi Vishwavidyalaya",
-                "ImageIDGP Laboratory",
-                "Kalyani Government Engineering College"
-            ],
-            copyright: { status: "Applied", diaryNumber: "SW-16412/2026-CO" },
-            description: "Engineered a Decision Support System (DSS) for Integrated Farming Systems in the Terai region. Optimized resource allocation for farmers by 40% by building a logic-heavy web platform that provides data-driven agricultural insights.", 
-            tags: ["React", "Node.js", "Express.js", "HTML", "CSS", "MongoDB"], 
-            image: "https://placehold.co/600x400/2ecc71/FFFFFF?text=Terai-IFS", 
+            description: "A responsive portfolio built with HTML, CSS, and JavaScript.", 
+            tags: ["HTML", "CSS", "JavaScript"], 
+            image: "https://placehold.co/600x400/2C3E50/FFFFFF?text=Portfolio", 
             status: "completed" 
         },
         { 
@@ -188,6 +178,16 @@ document.addEventListener('DOMContentLoaded', function() {
             description: "A specialized data tracking and analytics mobile application featuring an optimized core engine for livestock reproductive management, custom layout architectures, and secure local data synchronization.", 
             tags: ["Android SDK", "Java", "XML", "Gradle Build System", "Play Console Deployment"], 
             image: "https://placehold.co/600x400/17a2b8/FFFFFF?text=AI in Pig", 
+            status: "completed" 
+        },
+        { 
+            title: "B Bank", 
+            affiliations: [
+                "Independent"
+            ],
+            description: "An Smart Expenses Management Application. [Version 1.4]", 
+            tags: ["React", "Node.js", "HTML", "CSS", "MongoDB"], 
+            image: "https://placehold.co/600x400/3177e8/FFFFFF?text=B Bank", 
             status: "completed" 
         },
         { 
@@ -237,6 +237,16 @@ document.addEventListener('DOMContentLoaded', function() {
         const projectCard = document.createElement('div');
         projectCard.className = 'project-card hidden';
     
+        // Determine the CSS class based on status
+        const copyrightClass = project.copyright && project.copyright.status === "Registered" 
+            ? "project-copyright granted" 
+            : "project-copyright";
+        
+        // Change shield emoji/icon to a checkmark badge if granted
+        const copyrightStatusText = project.copyright && project.copyright.status === "Registered"
+            ? `✅ Copyright ${project.copyright.status}`
+            : `🛡 Copyright ${project.copyright ? project.copyright.status : ""}`;
+    
         projectCard.innerHTML = `
             <div class="project-image">
                 <img src="${project.image}" alt="${project.title}">
@@ -253,9 +263,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 ` : ""}
     
                 ${project.copyright ? `
-                <p class="project-copyright">
-                    🛡 Copyright ${project.copyright.status}
-                    (${project.copyright.diaryNumber})
+                <p class="${copyrightClass}">
+                    ${copyrightStatusText} (${project.copyright.diaryNumber})
                 </p>
                 ` : ""}
     
