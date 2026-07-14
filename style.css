@@ -868,11 +868,20 @@ body {
     margin-bottom: 0.5rem;
 }
 
+/* Default style for copyright (Applied/Pending) */
 .project-copyright {
-    font-size: 0.8rem;
-    color: #ffcc00;
-    font-weight: 600;
-    margin-bottom: 0.7rem;
+    color: #ffc107; /* Keep your existing orange/yellow color */
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+/* Dynamic style for officially granted/registered copyrights */
+.project-copyright.granted {
+    color: #2ecc71; /* Vibrant green to represent successful registration */
+    /* Alternative option: color: #00e5ff; (for a bright cyan matching your college text) */
 }
 
 /* Timeline (FIXED) */
