@@ -361,14 +361,14 @@ document.addEventListener('DOMContentLoaded', function() {
             { name: "R", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg", note: "Basics" }
         ],
         "IoT & Hardware Engineering": [
-            { name: "PCB Design & Fabrication", icon: "https://img.icons8.com/color/48/printed-circuit-board.png" },
+            { name: "PCB Design & Fabrication", icon: "https://img.icons8.com/fluency/48/circuit.png" },
             { name: "ESP32 Ecosystem", icon: "https://cdn.simpleicons.org/espressif/E7352C" },
             { name: "ESP8266 & D1 Mini", icon: "https://cdn.simpleicons.org/espressif/E7352C", note: "NodeMCU/WeMos" },
             { name: "Arduino Boards & IDE", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" }
         ],
         "EDA & CAD Software": [
-            { name: "Proteus Design Suite", icon: "https://img.icons8.com/color/48/integrated-circuit.png" },
-            { name: "Xilinx Vivado / ISE", icon: "https://upload.wikimedia.org/wikipedia/commons/0/07/Xilinx_Logo.svg" },
+            { name: "Proteus Design Suite", icon: "https://cdn-icons-png.flaticon.com/512/2103/2103633.png" },
+            { name: "Xilinx Vivado / ISE", icon: "https://cdn.simpleicons.org/xilinx/E01F27" },
             { name: "AutoCAD", icon: "https://cdn.simpleicons.org/autodesk/06B6C4" }
         ],
         "Mobile Development": [
