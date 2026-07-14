@@ -368,7 +368,7 @@ document.addEventListener('DOMContentLoaded', function() {
         ],
         "EDA & CAD Software": [
             { name: "Proteus Design Suite", icon: "https://cdn-icons-png.flaticon.com/512/2103/2103633.png" },
-            { name: "Xilinx Vivado / ISE", icon: "https://cdn.simpleicons.org/xilinx/E01F27" },
+            { name: "Xilinx Vivado / ISE", icon: "https://cdn.simpleicons.org/amd" },
             { name: "AutoCAD", icon: "https://cdn.simpleicons.org/autodesk/06B6C4" }
         ],
         "Mobile Development": [
