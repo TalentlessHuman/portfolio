@@ -444,6 +444,14 @@ document.addEventListener('DOMContentLoaded', function() {
             link: "https://drive.google.com/file/d/1CaCzByIqbuZ6DsmUO451ZZPsKKDnBNMy/view?usp=sharing"
         },
         {
+            title: "CERTIFICATE OF SERVICE – NATIONAL SERVICE SCHEME (NSS)",
+            issuer: "National Service Scheme (NSS), Kalyani Government Engineering College",
+            date: "15th July 2026",
+            description: "Awarded in recognition of four years of dedicated service (2022–2026) to the National Service Scheme (NSS). Served as NSS Student Lead (2024–2025) and NSS Student Coordinator (2025–2026), leading community outreach, environmental awareness, health and educational initiatives while coordinating volunteers and organizing impactful social service programs.",
+            image: "assets/C_nss.jpeg",
+            link: "https://drive.google.com/file/d/1UDqVyZpPotQgDNYmhJyDGWE1rmTOTY5U/view?usp=drive_link"
+        },
+        {
             title: "CERTIFICATE OF SERVICE AS CONVENOR OF LES QUIZERABLES (QUIZ CLUB OF KGEC)",
             issuer: "Les Quizerables, Kalyani Government Engineering College",
             date: "14th July 2026",
