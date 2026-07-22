@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const typingText = document.querySelector('.typing-text');
     
     if (typingText) {
-        const text = "Hi, It's<br>Bikram Soren";
+        const text="BIKRAM<br>SOREN";
     
         let i = 0;
     
