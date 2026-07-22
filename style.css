@@ -116,6 +116,46 @@ letter-spacing:.4px;
 
 }
 
+.project-status{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:8px;
+
+padding:6px 14px;
+
+border-radius:30px;
+
+font-size:.82rem;
+
+font-weight:600;
+
+margin-bottom:15px;
+
+}
+
+.project-status.completed{
+
+background:rgba(0,255,150,.12);
+
+color:#22c55e;
+
+border:1px solid rgba(34,197,94,.3);
+
+}
+
+.project-status.ongoing{
+
+background:rgba(255,170,0,.12);
+
+color:#f59e0b;
+
+border:1px solid rgba(245,158,11,.3);
+
+}
+
 .hero-description{
 
 font-size:1.08rem;
