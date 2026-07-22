@@ -142,6 +142,70 @@ margin-bottom:35px;
 
 }
 
+
+.hero-stats{
+
+display:flex;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+margin-bottom:35px;
+
+}
+
+.stat-card{
+
+min-width:120px;
+
+padding:18px;
+
+background:var(--card-bg);
+
+border:1px solid var(--border-color);
+
+border-radius:16px;
+
+text-align:center;
+
+transition:.35s;
+
+backdrop-filter:blur(10px);
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-6px);
+
+border-color:var(--accent);
+
+box-shadow:
+0 0 20px rgba(0,255,255,.18);
+
+}
+
+.stat-card h3{
+
+font-size:2rem;
+
+color:var(--accent);
+
+font-family:'Orbitron';
+
+margin-bottom:6px;
+
+}
+
+.stat-card p{
+
+font-size:.95rem;
+
+color:var(--text-secondary);
+
+}
+
 .primary-btn{
 
 padding:14px 28px;
