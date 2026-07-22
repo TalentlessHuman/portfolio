@@ -221,6 +221,12 @@ document.addEventListener('DOMContentLoaded', function() {
     const completedProjects = projects.filter(p => p.status === 'completed');
     const ongoingProjects = projects.filter(p => p.status === 'ongoing');
 
+    <div class="project-status ${project.status}">
+        ${project.status === "completed"
+            ? '<i class="fas fa-check-circle"></i> Completed'
+            : '<i class="fas fa-flask"></i> Ongoing'}
+    </div>
+
     // const createProjectCard = (project) => {
     //     const projectCard = document.createElement('div');
     //     projectCard.className = 'project-card hidden';
